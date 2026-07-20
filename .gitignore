@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fusion 360 local backups / autosaves
+*.f3d.lock
+*~
+
+# Illustrator backups
+*.ai.bak
+Backup_of_*
+
+# Slicer output (keep source .stl, ignore machine-specific gcode)
+*.gcode
+*.3mf
+
+# Temp / archive
+*.tmp
+*.zip
